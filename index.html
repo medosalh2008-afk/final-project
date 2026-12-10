@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fresh burgers, pizza and pasta at Foene. Book a table or explore our menu.">
+  <title>Foene | Fresh food, made with care</title>
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Foene home">Foene<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="main-nav" aria-label="Main navigation">
+        <a class="active" href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#book">Book a table</a>
+        <a href="#reviews">Reviews</a>
+      </nav>
+      <a class="cart-link" href="#menu" aria-live="polite"><span aria-hidden="true">＋</span> Cart <b id="cart-count">0</b></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Good food, good mood</p>
+          <h1>Enjoy your<br><span>meal.</span></h1>
+          <p>Fresh ingredients, delicious recipes and a little extra love in every bite. Find your new favorite at Foene.</p>
+          <a class="button" href="#menu">View menu <span aria-hidden="true">→</span></a>
+        </div>
+        <a class="scroll-cue" href="#offers">Scroll to explore <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+
+    <section class="offers section-pad" id="offers" aria-label="Special offers">
+      <div class="container offer-grid">
+        <article class="offer-card">
+          <img src="images/o1.jpg" alt="Freshly made burger" loading="lazy">
+          <div><p class="offer-kicker">Tuesday &amp; Thursday</p><h2>20% off</h2><a class="mini-button" href="#menu">Order now</a></div>
+          <span class="offer-spark" aria-hidden="true">✦</span>
+        </article>
+        <article class="offer-card">
+          <img src="images/o2.jpg" alt="Pizza topped with fresh tomato" loading="lazy">
+          <div><p class="offer-kicker">Every Wednesday</p><h2>Pizza day · 15% off</h2><a class="mini-button" href="#menu">Order now</a></div>
+          <span class="offer-spark" aria-hidden="true">✦</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark-eyebrow">Made fresh for you</p>
+          <h2>Our menu</h2>
+          <p>Comfort food favorites, prepared fresh and served with a smile.</p>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card"><div class="food-image"><img src="images/f1.png" alt="Creamy seafood pizza" loading="lazy"></div><div class="food-info"><p class="food-type">Pizza</p><h3>Seafood Pizza</h3><p class="food-description">Creamy cheese, shrimp and herbs on a crisp crust.</p><div class="food-bottom"><span class="price">$12.00</span><button class="add-button" type="button" aria-label="Add Seafood Pizza to cart">+</button></div></div></article>
+          <article class="menu-card"><div class="food-image"><img src="images/f2.png" alt="Cheeseburger with lettuce and tomato" loading="lazy"></div><div class="food-info"><p class="food-type">Burger</p><h3>Classic Burger</h3><p class="food-description">Juicy grilled beef, melted cheese and crisp greens.</p><div class="food-bottom"><span class="price">$9.50</span><button class="add-button" type="button" aria-label="Add Classic Burger to cart">+</button></div></div></article>
+          <article class="menu-card"><div class="food-image"><img src="images/f3.png" alt="Pizza with tomato, olives and basil" loading="lazy"></div><div class="food-info"><p class="food-type">Pizza</p><h3>Garden Pizza</h3><p class="food-description">Tomato, olives and basil with our house cheese blend.</p><div class="food-bottom"><span class="price">$11.00</span><button class="add-button" type="button" aria-label="Add Garden Pizza to cart">+</button></div></div></article>
+          <article class="menu-card"><div class="food-image"><img src="images/f4.png" alt="Pasta with vegetables and olives" loading="lazy"></div><div class="food-info"><p class="food-type">Pasta</p><h3>Garden Pasta</h3><p class="food-description">A colorful mix of pasta, vegetables and olives.</p><div class="food-bottom"><span class="price">$8.00</span><button class="add-button" type="button" aria-label="Add Garden Pasta to cart">+</button></div></div></article>
+          <article class="menu-card"><div class="food-image"><img src="images/f5.png" alt="Golden french fries" loading="lazy"></div><div class="food-info"><p class="food-type">Side</p><h3>French Fries</h3><p class="food-description">Golden, crispy fries with a pinch of sea salt.</p><div class="food-bottom"><span class="price">$4.00</span><button class="add-button" type="button" aria-label="Add French Fries to cart">+</button></div></div></article>
+          <article class="menu-card"><div class="food-image"><img src="images/f6.png" alt="A pizza with a variety of toppings" loading="lazy"></div><div class="food-info"><p class="food-type">Pizza</p><h3>Party Pizza</h3><p class="food-description">A little bit of everything on one shareable pizza.</p><div class="food-bottom"><span class="price">$13.00</span><button class="add-button" type="button" aria-label="Add Party Pizza to cart">+</button></div></div></article>
+          <article class="menu-card"><div class="food-image"><img src="images/f7.png" alt="Crispy chicken burger" loading="lazy"></div><div class="food-info"><p class="food-type">Burger</p><h3>Crispy Chicken</h3><p class="food-description">Crunchy chicken, fresh lettuce and creamy sauce.</p><div class="food-bottom"><span class="price">$9.00</span><button class="add-button" type="button" aria-label="Add Crispy Chicken to cart">+</button></div></div></article>
+          <article class="menu-card"><div class="food-image"><img src="images/f8.png" alt="Grilled chicken burger" loading="lazy"></div><div class="food-info"><p class="food-type">Burger</p><h3>Grilled Chicken</h3><p class="food-description">Tender grilled chicken with lettuce and tomato.</p><div class="food-bottom"><span class="price">$9.00</span><button class="add-button" type="button" aria-label="Add Grilled Chicken to cart">+</button></div></div></article>
+          <article class="menu-card"><div class="food-image"><img src="images/f9.png" alt="Baked pasta with cheese" loading="lazy"></div><div class="food-info"><p class="food-type">Pasta</p><h3>Baked Pasta</h3><p class="food-description">Pasta baked with rich tomato sauce and cheese.</p><div class="food-bottom"><span class="price">$8.50</span><button class="add-button" type="button" aria-label="Add Baked Pasta to cart">+</button></div></div></article>
+        </div>
+        <p class="cart-message" id="cart-message" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="about-section section-pad" id="about">
+      <div class="container about-grid">
+        <div class="about-image"><img src="images/about-img.png" alt="Burger ingredients stacked in the air" loading="lazy"></div>
+        <div class="about-copy"><p class="eyebrow">Our story</p><h2>We are Foene</h2><p>We believe that a great meal starts with fresh ingredients and ends with happy people. Our kitchen brings together the flavors you love, made fresh every day.</p><p>Drop by for a quick lunch, bring your friends for dinner, or book a table for a special moment. There is always room for one more at Foene.</p><a class="button" href="#book">Book a table <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="booking-section section-pad" id="book">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark-eyebrow">We saved you a seat</p>
+          <h2>Book a table</h2>
+          <p>Tell us when you are coming and we will have your table ready.</p>
+        </div>
+        <div class="booking-grid">
+          <form class="booking-form" id="booking-form">
+            <label for="guest-name">Your name</label>
+            <input id="guest-name" name="name" type="text" placeholder="Full name" autocomplete="name" required>
+            <label for="guest-phone">Phone number</label>
+            <input id="guest-phone" name="phone" type="tel" placeholder="e.g. 010 1234 5678" autocomplete="tel" required>
+            <label for="guest-email">Email address</label>
+            <input id="guest-email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+            <div class="form-row">
+              <div><label for="booking-date">Date</label><input id="booking-date" name="date" type="date" required></div>
+              <div><label for="guest-count">Guests</label><select id="guest-count" name="guests"><option>2 people</option><option>1 person</option><option>3 people</option><option>4 people</option><option>5+ people</option></select></div>
+            </div>
+            <button class="button submit-button" type="submit">Reserve a table <span aria-hidden="true">→</span></button>
+            <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          </form>
+          <div class="map-card" role="img" aria-label="Illustrated map showing Foene in downtown Cairo">
+            <div class="map-block block-one"></div><div class="map-block block-two"></div><div class="map-block block-three"></div><div class="map-block block-four"></div>
+            <span class="road road-one"></span><span class="road road-two"></span><span class="road road-three"></span><span class="road road-four"></span>
+            <div class="map-place"><span class="map-pin">●</span><strong>Foene</strong><small>Downtown Cairo</small></div>
+            <span class="map-label label-one">Tahrir Square</span><span class="map-label label-two">Nile Street</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews-section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow dark-eyebrow">Kind words from our guests</p>
+          <h2>What our customers say</h2>
+        </div>
+        <div class="review-grid">
+          <article class="review-card"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“Everything tasted fresh, and the burger was one of the best I have had. We will definitely be back.”</p><div class="review-person"><img src="images/client1.jpg" alt="Mariam, a Foene customer" loading="lazy"><div><strong>Mariam Khaled</strong><span>Happy customer</span></div></div></article>
+          <article class="review-card"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><p>“A lovely place for dinner with friends. Great pizza, friendly service and a warm atmosphere.”</p><div class="review-person"><img src="images/client2.jpg" alt="Malek, a Foene customer" loading="lazy"><div><strong>Malek Hassan</strong><span>Happy customer</span></div></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div><a class="brand footer-brand" href="#home">Foene<span>.</span></a><p>Fresh food, made with care.<br>Good times served daily.</p></div>
+      <div><h2>Contact</h2><a href="tel:+201001234567">+20 100 123 4567</a><a href="mailto:hello@foene.example">hello@foene.example</a></div>
+      <div><h2>Opening hours</h2><p>Every day<br>12:00 pm – 11:00 pm</p></div>
+      <div><h2>Follow along</h2><div class="social-links"><a href="#reviews" aria-label="Instagram">ig</a><a href="#reviews" aria-label="Facebook">f</a><a href="#reviews" aria-label="TikTok">♪</a></div></div>
+    </div>
+    <div class="container copyright">© <span id="year">2026</span> Foene Restaurant. Made with care.</div>
+  </footer>
+</body>
+</html>
